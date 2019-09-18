@@ -5,5 +5,6 @@ Choosing a game type:
 - Story based, Adventure game? Be in the future, and go back in time and fix issues in the past. Assassins creedish game.
 - Survival games
 - Wall-E like future apocalypse scenario.
-- Real time where you have to forfill orders before being overwhelmed
+- Real time where you have to fulfill orders before being overwhelmed
 - Survival, Where a character tries not to die in the effects of climate change
+- Factory game where you produce products and get score
