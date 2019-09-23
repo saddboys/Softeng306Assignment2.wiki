@@ -8,3 +8,16 @@ Choosing a game type:
 - Real time where you have to fulfill orders before being overwhelmed
 - Survival, Where a character tries not to die in the effects of climate change
 - Factory game where you produce products and get score
+
+20/09/2019 - 10:15am:
+- Talking about meeting times - Discussing when everyone is available? Possibly Fridays, during lecture times,
+- User type discussion
+- Elaboration on game features
+- Story discussion - A world set in sometime in the recent future
+- Assets participation: Ernest possibly doing music, David doing the art
+- Talking about who is presenting and what to present: David,Jin,Tao
+
+
+23/09/2019 - 11:30am:
+- Team presenting will write about slides
+- Others will work on project plan
