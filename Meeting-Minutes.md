@@ -21,3 +21,14 @@ Choosing a game type:
 23/09/2019 - 11:30am:
 - Team presenting will write about slides
 - Others will work on project plan
+
+27/09/2019 - 10:30am:
+- Discussion on project structure
+- Tile objects, containing terrain and building objects
+- Terrain object
+- building object containing the building's resource and CO2 output
+- City object representing player, containing money, resources, temperature, CO2 etc.
+- All buildings are linked to city CO2 output
+- Event objects which are influenced by state of the city
+- 
+
