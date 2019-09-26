@@ -30,5 +30,5 @@ Choosing a game type:
 - City object representing player, containing money, resources, temperature, CO2 etc.
 - All buildings are linked to city CO2 output
 - Event objects which are influenced by state of the city
-- 
-
+- UI object with resource representation
+- Map object for generation of map and collection of tiles
