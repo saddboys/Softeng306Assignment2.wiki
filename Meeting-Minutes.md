@@ -35,3 +35,6 @@ Choosing a game type:
 - Created the UML Diagram
 - Created Lo-fi prototype
 - Upon structure creation/deletion, set tile to have a in-progress state. (E.g construction site/destruction site on tile as opposed to complete structure)
+
+- Questions
+- Are all the tiles visible in the screen, or will we have some sort of scroll/zoom functionality (camera?)
