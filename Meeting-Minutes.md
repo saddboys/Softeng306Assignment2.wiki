@@ -32,3 +32,5 @@ Choosing a game type:
 - Event objects which are influenced by state of the city
 - UI object with resource representation
 - Map object for generation of map and collection of tiles
+- Created the UML Diagram
+- Created Lo-fi prototype
