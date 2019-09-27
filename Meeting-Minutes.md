@@ -34,3 +34,4 @@ Choosing a game type:
 - Map object for generation of map and collection of tiles
 - Created the UML Diagram
 - Created Lo-fi prototype
+- Upon structure creation/deletion, set tile to have a in-progress state. (E.g construction site/destruction site on tile as opposed to complete structure)
