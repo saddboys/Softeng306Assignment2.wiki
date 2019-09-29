@@ -48,6 +48,7 @@ Choosing a game type:
         - Map 
             - ask all the tiles' CO2 and money contributions.
             - register onclick tile event, get the tile that was clicked, and be able to add a structure to the tile.
+            - register onAddStructure event, notify stats for stat changes.
         - Game
               - show end screen once turn reaches a certain amount.
     - Map & Tiles (2 people) - Brian & David
