@@ -44,18 +44,17 @@ Choosing a game type:
 - Submit Design Docs
 - Start coding.
 - Things we need to do this week:
-    - Map & Tiles
+    - Map & Tiles (2 people) - Brian & David
         - Finish simple map,
         - Simple map generation,
         - Implement tile class to take in terrain and structure.
-        - Implement simple terrain and structures
-    - Game
-        - Turns
+        - Implement simple terrain and structures (classes and instances)
+    - Game (2 people) - Jin & Ernest
+        - Turns counter
         - Health & Scoring
-    - Start menu screen and End screen (just a scene for now)
+    - Start menu screen and End screen (just a scene for now) (1 person) - Tao
         - Button to enter game
-        - Overlay for both screens
-
-    - Tile input - toolbar.
+        - Overlays
+    - Tile input - toolbar. (2 people) - Angela & Maggie
         - StructureFactory
         - Select, point and click.
