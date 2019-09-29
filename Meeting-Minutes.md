@@ -43,3 +43,16 @@ Choosing a game type:
 - Review UML diagram and lo-fi prototype
 - Submit Design Docs
 - Start coding.
+- Things we need to do this week:
+    - Map & Tiles
+        - Finish simple map
+        - Implement tile class to take in terrain and structure.
+        - Implement simple terrain and structures
+    - Game
+        - Turns
+        - Health & Scoring
+    - Start menu screen and End screen (just a scene for now)
+        - Button to enter game
+    - Tile input - toolbar.
+        - StructureFactory
+        - Select, point and click.
