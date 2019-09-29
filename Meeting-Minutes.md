@@ -45,7 +45,8 @@ Choosing a game type:
 - Start coding.
 - Things we need to do this week:
     - Map & Tiles
-        - Finish simple map
+        - Finish simple map,
+        - Simple map generation,
         - Implement tile class to take in terrain and structure.
         - Implement simple terrain and structures
     - Game
