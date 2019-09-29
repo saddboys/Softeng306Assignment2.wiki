@@ -44,6 +44,12 @@ Choosing a game type:
 - Submit Design Docs
 - Start coding.
 - Things we need to do this week:
+    - Interface - Everyone
+        - Map 
+              - ask all the tiles' CO2 and money contributions.
+              - register onclick tile event, get the tile that was clicked, and be able to add a structure to the tile.
+        - Game
+              - show end screen once turn reaches a certain amount.
     - Map & Tiles (2 people) - Brian & David
         - Finish simple map,
         - Simple map generation,
