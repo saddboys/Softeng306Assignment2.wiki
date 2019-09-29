@@ -38,3 +38,6 @@ Choosing a game type:
 
 - Questions
 - Are all the tiles visible in the screen, or will we have some sort of scroll/zoom functionality (camera?)
+
+30/09/2019 - 10:20am:
+- Review UML diagram and lo-fi prototype
