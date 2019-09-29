@@ -54,6 +54,8 @@ Choosing a game type:
         - Health & Scoring
     - Start menu screen and End screen (just a scene for now)
         - Button to enter game
+        - Overlay for both screens
+
     - Tile input - toolbar.
         - StructureFactory
         - Select, point and click.
