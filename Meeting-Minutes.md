@@ -44,7 +44,7 @@ Choosing a game type:
 - Submit Design Docs
 - Start coding.
 - Things we need to do this week:
-    - Interface - Everyone
+    - Interface - Everyone. This is working out the project skeleton so that we have the APIs that each of us can work with before the systems we depend on are implemented.
         - Map 
             - ask all the tiles' CO2 and money contributions.
             - register onclick tile event, get the tile that was clicked, and be able to add a structure to the tile.
