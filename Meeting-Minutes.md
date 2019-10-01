@@ -65,3 +65,10 @@ Choosing a game type:
     - Tile input - toolbar. (2 people) - Angela & Maggie
         - StructureFactory
         - Select, point and click.
+
+1/10/2019
+- Integrated map generation into skeleton.
+- Encountered issues with inheriting from `MonoBehaviour` when it is not needed.
+- First merge conflict with meta files' `guid`. Picking one of them works.
+- The skeleton was missing the following:
+    - A way to check if a toolbar button should be disabled (e.g. if the requirements to build a structure has not been met yet). The `StructureFactory` class should have a `bool CanStartBuilding(ref string reason)` method, which will perform its required checks (such as population requirement, turn count requirement, cost (wealth requirement), popularity requirement, quest requirement, etc. For some basic structures, their concrete `StructureFactory()` can always return true. For common structures that costs money and have other requirements, they can check for `City.Stats` requirements (where a reference to `City` can be obtained at construction time). This way is probably better to handle requirements logic for building structures onto tiles too, instead of the events approach where the requirement logic for a single structure is scattered all over the different classes.
