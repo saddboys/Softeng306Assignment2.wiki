@@ -86,3 +86,8 @@ Choosing a game type:
 - Play testing
 - Finish prototype checklist
 
+- 6:33pm
+- Need to finish writing up the Prototype Checklist
+- Need to merge everything together into master
+- Build game and create new branch called PROTOTYPE
+
