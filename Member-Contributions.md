@@ -27,7 +27,7 @@
 ### Maggie
 * Toolbar
 * Presentation slides and wiki
+
 ### Tao
 * Start and End screen overlays
 * Features Checklist 
-* Playtesting
