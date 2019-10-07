@@ -1,3 +1,5 @@
+(All meetings in UG4)
+
 ## INITIAL PLANNING STAGE
 ### 18/09/2019
 Choosing a game type:
