@@ -1,5 +1,5 @@
 ## INITIAL PLANNING STAGE
-18/09/2019
+### 18/09/2019
 Choosing a game type:
 - City builder (see Electro-city)
 - Tetrash -> Tetris inspired game
@@ -10,7 +10,7 @@ Choosing a game type:
 - Survival, Where a character tries not to die in the effects of climate change
 - Factory game where you produce products and get score
 
-20/09/2019 - 10:15am:
+### 20/09/2019 - 10:15am:
 - Talking about meeting times - Discussing when everyone is available? Possibly Fridays, during lecture times,
 - User type discussion
 - Elaboration on game features
@@ -19,12 +19,12 @@ Choosing a game type:
 - Talking about who is presenting and what to present: David,Jin,Tao
 
 
-23/09/2019 - 11:30am:
+### 23/09/2019 - 11:30am:
 - Team presenting will write about slides
 - Others will work on project plan
 
 ## DESIGN DOCS STAGE
-27/09/2019 - 10:30am:
+### 27/09/2019 - 10:30am:
 - Discussion on project structure
 - Tile objects, containing terrain and building objects
 - Terrain object
@@ -41,7 +41,7 @@ Choosing a game type:
 - Questions
 - Are all the tiles visible in the screen, or will we have some sort of scroll/zoom functionality (camera?)
 
-30/09/2019 - 10:20am:
+### 30/09/2019 - 10:20am:
 - Review UML diagram and lo-fi prototype
 - Submit Design Docs
 - Start coding.
@@ -70,7 +70,7 @@ Choosing a game type:
 
 
 ## PROTOTYPE STAGE
-1/10/2019
+### 1/10/2019
 
 **Attendees: Everyone**
 
@@ -80,7 +80,7 @@ Choosing a game type:
 - The skeleton was missing the following:
     - A way to check if a toolbar button should be disabled (e.g. if the requirements to build a structure has not been met yet). The `StructureFactory` class should have a `bool CanStartBuilding(ref string reason)` method, which will perform its required checks (such as population requirement, turn count requirement, cost (wealth requirement), popularity requirement, quest requirement, etc. For some basic structures, their concrete `StructureFactory()` can always return true. For common structures that costs money and have other requirements, they can check for `City.Stats` requirements (where a reference to `City` can be obtained at construction time). This way is probably better to handle requirements logic for building structures onto tiles too, instead of the events approach where the requirement logic for a single structure is scattered all over the different classes.
 
-04/10/2019 - 11:00am:
+### 04/10/2019 - 11:00am:
 
 **Attendees: Everyone but Ernest (was present on Discord)**
 
@@ -89,7 +89,7 @@ Choosing a game type:
 - Make presentation slides
 - Keep working on Implementations
 
-07/10/2019 - 10:00am:
+### 07/10/2019 - 10:00am:
 
 **Attendees: Everyone**
 
