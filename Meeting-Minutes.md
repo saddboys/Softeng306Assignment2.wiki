@@ -80,9 +80,9 @@ Choosing a game type:
 - Keep working on Implementations
 
 07/10/2019 - 10:00am:
-- Resolving merge conflicts
-- finishing touches for prototype
-- presentation prep
-- play testing
-- finishing prototype checklist
+- Resolve merge conflicts
+- Finish touches for prototype
+- Presentation prep
+- Play testing
+- Finish prototype checklist
 
