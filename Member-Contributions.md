@@ -3,8 +3,14 @@
 ### Angela
 
 ### Brian
+* Tiles and Terrain
+* Map Generation Final Architecture
+* In game Events
 
 ### David
+* Sprites
+* Structure logic
+* Map Generation Initial Architecture
 
 ### Ernest
 
