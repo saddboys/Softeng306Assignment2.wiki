@@ -14,6 +14,10 @@
 * Map Generation Initial Architecture
 
 ### Ernest
+* Project skeleton and class interfaces
+* Structure and stats update mechanism
+* Top stats bar
+* Game turns bar and turns logic
 
 ### Jin
 
