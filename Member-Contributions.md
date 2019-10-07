@@ -20,6 +20,9 @@
 * Game turns bar and turns logic
 
 ### Jin
+* Top stats bar
+* In game events
+* Game turns bar and turns logic
 
 ### Maggie
 * Toolbar
