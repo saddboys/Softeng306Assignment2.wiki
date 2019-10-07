@@ -1,3 +1,13 @@
 Format: Name, UPI, Github Username
 
-Tao Natalie Zhu, tzhu442, tnzhu
+**Angela Huang**, ahua186, xoneon
+
+**Brian Nguyen**, bugn877, Sabatr
+
+**Chuyang Chen**, cche381, saddboys
+
+**Jin Kyu Kim**, jkim584, JraKyun
+
+**Maggie Liu**, mliu443, mliu443
+
+**Tao Natalie Zhu**, tzhu442, tnzhu
