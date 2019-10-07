@@ -16,8 +16,8 @@
 ### Ernest
 * Project skeleton and class interfaces
 * Structure and stats update mechanism
-* Top stats bar
-* Game turns bar and turns logic
+* Top stats bar (Pair programming with Jin 50%-50%)
+* Game turns bar and turns logic (Pair programming with Jin 50%-50%)
 
 ### Jin
 * Top stats bar
