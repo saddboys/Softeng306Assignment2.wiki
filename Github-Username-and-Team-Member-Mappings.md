@@ -6,6 +6,8 @@ Format: Name, UPI, Github Username
 
 **Chuyang Chen**, cche381, saddboys
 
+**Ernest Wong**, ewon746, ErnWong
+
 **Jin Kyu Kim**, jkim584, JraKyun
 
 **Maggie Liu**, mliu443, mliu443
