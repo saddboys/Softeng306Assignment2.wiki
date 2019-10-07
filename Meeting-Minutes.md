@@ -103,4 +103,6 @@ Choosing a game type:
 - Need to finish writing up the Prototype Checklist
 - Need to merge everything together into master
 - Build game and create new branch called PROTOTYPE
+- Concerns: The user does not know how the end turn functionality works (Mainly because wealth did not decrement)
+- Need to have sprites to represent 'iterim' structures, ones that have not been fully built, since structures and their effects are only applied at the next turn. 
 
