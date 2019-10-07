@@ -1,3 +1,4 @@
+## INITIAL PLANNING STAGE
 18/09/2019
 Choosing a game type:
 - City builder (see Electro-city)
@@ -22,6 +23,7 @@ Choosing a game type:
 - Team presenting will write about slides
 - Others will work on project plan
 
+## DESIGN DOCS STAGE
 27/09/2019 - 10:30am:
 - Discussion on project structure
 - Tile objects, containing terrain and building objects
@@ -66,6 +68,8 @@ Choosing a game type:
         - StructureFactory
         - Select, point and click.
 
+
+## PROTOTYPE STAGE
 1/10/2019
 - Integrated map generation into skeleton.
 - Encountered issues with inheriting from `MonoBehaviour` when it is not needed.
