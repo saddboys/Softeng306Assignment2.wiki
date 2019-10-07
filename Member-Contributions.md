@@ -7,7 +7,7 @@
 * Map Generation Final Architecture
 * In game Events
 
-### David
+### Chuyang
 * Sprites
 * Structure logic
 * Map Generation Initial Architecture
