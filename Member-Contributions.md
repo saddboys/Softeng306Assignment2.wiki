@@ -22,4 +22,5 @@
 * Presentation slides and wiki
 ### Tao
 * Start and End screen overlays
-* Features Checklist
+* Features Checklist 
+* Playtesting
