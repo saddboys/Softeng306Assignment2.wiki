@@ -108,3 +108,11 @@ Choosing a game type:
 - Concerns: The user does not know how the end turn functionality works (Mainly because wealth did not decrement)
 - Need to have sprites to represent 'iterim' structures, ones that have not been fully built, since structures and their effects are only applied at the next turn. 
 
+09/10/2019 4:09pm
+- Next steps
+- Implement 2.5D via changing z values and adding a little outcrop to tile sprites
+- UI colour
+- Story events (dynamic vs fixed) we chose dynamic
+- Character design prototypes
+- Possible advanced features: map generation, achievement system
+
