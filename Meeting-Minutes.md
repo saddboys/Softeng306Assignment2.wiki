@@ -117,7 +117,7 @@ Choosing a game type:
 - Possible advanced features: map generation, achievement system
 
 ## FINAL GAME STAGE
-### 14/10/2019
+### 14/10/2019 10:00am 
 **Attendees: Everyone**
 - Leaders for the week: Angela, Tao
 - Everyone worked on different aspects of the game
