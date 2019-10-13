@@ -125,4 +125,5 @@ Choosing a game type:
 - Angela: Sprites for toolbar
 - Brian, David, Jin: Tile generation
 - Ernest: Animation for updating of stats
+- Change for the ending scene: Have a dialogue similar to the initial story introduction for the ending scenes. 
 
