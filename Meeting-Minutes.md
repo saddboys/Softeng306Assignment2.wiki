@@ -116,3 +116,13 @@ Choosing a game type:
 - Character design prototypes
 - Possible advanced features: map generation, achievement system
 
+## FINAL GAME STAGE
+### 14/10/2019
+**Attendees: Everyone**
+- Leaders for the week: Angela, Tao
+- Everyone worked on different aspects of the game
+- Maggie and Tao: Introductory story
+- Angela: Sprites for toolbar
+- Brian, David, Jin: Tile generation
+- Ernest: Animation for updating of stats
+
