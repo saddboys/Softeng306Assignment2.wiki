@@ -131,3 +131,7 @@ Choosing a game type:
 **Attendees: Everyone**
 - Merged completed components (start screen, dialogue)
 - Continued to work on the game
+
+### 17/10/2019 10:00am 
+**Attendees: Ernest, Maggie, Brian**
+- Continued to work on the game
