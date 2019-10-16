@@ -127,3 +127,7 @@ Choosing a game type:
 - Ernest: Animation for updating of stats
 - Change for the ending scene: Have a dialogue similar to the initial story introduction for the ending scenes. 
 
+### 16/10/2019 10:00am 
+**Attendees: Everyone**
+- Merged completed components (start screen, dialogue)
+- Continued to work on the game
