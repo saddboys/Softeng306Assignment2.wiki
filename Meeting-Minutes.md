@@ -135,3 +135,7 @@ Choosing a game type:
 ### 17/10/2019 10:00am 
 **Attendees: Ernest, Maggie, Brian**
 - Continued to work on the game
+
+### 18/10/2019 11:00am 
+**Attendees: Ernest, Maggie, Brian, David(Chuyang), Tao, Jin**
+- Continued to work on the game
