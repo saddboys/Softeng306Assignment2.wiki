@@ -4,7 +4,7 @@ Format: Name, UPI, Github Username
 
 **Brian Nguyen**, bugn877, Sabatr
 
-**Chuyang Chen**, cche381, saddboys
+**Chuyang Chen**, cche381, saddboys/David Chen
 
 **Ernest Wong**, ewon746, ErnWong
 
