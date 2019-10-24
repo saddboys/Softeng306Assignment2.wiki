@@ -14,7 +14,11 @@ A section "Reflections on RUP" where you go over how the phases of RUP or the it
     Many projects are created by many teams, sometimes in various locations, different platforms may be used, etc.
 
 ## Phase 1: Inception.
-We decided on a project which we all wanted to work on in order to provide stability to the product vision at the initial stages. Our logic was that a popular project will improve future vision and architecture of the project's features. In addition to this, once we had made the choice of our game genre, we expanded upon what of the provided design features could be reasonably achieved within the given time-frame. Due to this, the first phase went smoothly for our project.
+We decided on a project which we all wanted to work on in order to provide stability to the product vision at the initial stages. Our logic was that a popular project will improve future vision and architecture of the project's features. In addition to this, once we had made the choice of our game genre, we expanded upon what of the provided design features could be reasonably achieved within the given time-frame. The features we decided upon initially were: custom assets and sounds, a 2.5D game, and possible monetisation options.
+
+We decided in the next phase, we would begin to plan the project structure - in particular the class structure.
+
+Due to this, the first phase went smoothly for our project.
 
 ## Phase 2: Elaboration. 
 
