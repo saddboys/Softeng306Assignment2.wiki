@@ -37,5 +37,7 @@
 
 ### Tao
 * Start and End screen overlays
+* UI Styling
+* Story route management for endings. 
 * Features Checklist 
 * Story 
