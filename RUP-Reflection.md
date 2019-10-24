@@ -18,7 +18,7 @@ We decided on a project which we all wanted to work on in order to provide stabi
 
 We decided in the next phase, we would begin to plan the project structure - in particular the class structure.
 
-Due to this, the first phase went smoothly for our project.
+Due to this, the first phase went smoothly for our project: we had followed the RUP process within a phase successfully.
 
 ## Phase 2: Elaboration. 
 
