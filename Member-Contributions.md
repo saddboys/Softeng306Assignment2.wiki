@@ -7,7 +7,7 @@
 ### Brian
 * Tiles and Terrain
 * Map Generation Final Architecture
-* In game Events
+* In game Events / Event Sprites
 * Particles
 
 ### Chuyang
