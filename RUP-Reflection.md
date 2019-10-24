@@ -1,13 +1,20 @@
 A section "Reflections on RUP" where you go over how the phases of RUP or the iterative nature of RUP worked for you in this project, including what went well and what aspects could have been better.
+
     Is the vision of the product stable?
     Is the architecture stable?
     Does the executable demonstration indicate that major risk elements are addressed and resolved?
     Is the construction phase plan sufficiently detailed and accurate?
-    Do all stakeholders agree that the current vision can be achieved using current plan in the context of the current architecture?
+    Do all stakeholders agree that the current vision can be achieved using current plan?
     Is the actual vs. planned resource expenditure acceptable?
+    Develop iteratively: It is best to know all requirements in advance
+    Always keep in mind the requirements set by users.
+    Use components Breaking down an advanced project is not only suggested but in fact unavoidable.
+    Use diagrams to represent all major components, users, and their interaction
+    Always make testing a major part of the project at any point of time.
+    Many projects are created by many teams, sometimes in various locations, different platforms may be used, etc.
 
 ## Phase 1: Inception.
-We decided on a project which we all wanted to work on. 
+We decided on a project which we all wanted to work on in order to provide stability to the product vision at the initial stages. Our logic was that a popular project will improve future vision and architecture of the project's features. In addition to this, once we had made the choice of our game genre, we expanded upon what of the provided design features could be reasonably achieved within the given time-frame. Due to this, the first phase went smoothly for our project.
 
 ## Phase 2: Elaboration. 
 
