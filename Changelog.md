@@ -53,7 +53,7 @@
 - Added story ending
 - Added ability to rotate the map
 
-21/10/219
+21/10/2019
 - Added Options menu
 - Added cheats
 - Improved user experience graphics (flashing red)
