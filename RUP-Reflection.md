@@ -55,4 +55,14 @@ The iterative nature of RUP worked well for us in this phase, because it made su
 
 ## Phase 5: Construction #3.
 
+The final game was built on the prototype. Based on the feedback from the prototype, we extended some features to enhance the game experience and added additional features.  Some design decisions were made to ensure the game works as expected without significant problems that would affect user experience. For instance, the story event manager will observe if the dialogue has finished; this ensures that the event request will be thrown after dialogues. This logic was added to the story event manager in this phase. As mentioned, the development of dialogues and dialogue manager was later on used for the tutorial implementation. All of these implementations demonstrated the reusability of software code and the iteration of each construction phase. 
+
+Level generation was implemented in the last iteration of construction. We decided to do a fix level generation for this game. Therefore a lot of commonalities between each level with varieties. To make the next level more challenging, engaging, and less repetitive, we randomly generated many tiles and constrained the number of tiles within some areas to make the game more realistic. 
+
+The animations and storyline served for serious mapping that was also further developed from the prototype. 
+
+All of the three construction phases show the software will iteratively progress through.
+
 ## Phase 6: Transition.
+
+The game is set up on the web. The documentation is finalised. Well done team seesharper!
