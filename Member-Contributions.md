@@ -36,6 +36,7 @@
 * Toolbar
 * Presentation slides and wiki
 * Story
+* Dialogue UI
 
 ### Tao
 * Start and End screen overlays
