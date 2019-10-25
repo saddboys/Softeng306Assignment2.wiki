@@ -1,8 +1,10 @@
 # PROTOTYPE
 
 ### Angela
-* Storyline document
-* Toolbar 
+* Storyline & Endings
+* Story events
+* Toolbar
+* Statbar icons
 
 ### Brian
 * Tiles and Terrain
