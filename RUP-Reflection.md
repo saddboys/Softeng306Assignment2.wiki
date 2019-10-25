@@ -44,6 +44,12 @@ This is very well done and sets the fundamentals of the backend structure logic.
 However, there was something that we could have done better. We were focusing on implementing codes on different branches, but we overlooked merge conflicts on Github and had no experience in merging game scenes. Therefore it took over half-day to combine work to one branch.    
 
 ## Phase 4: Construction #2.
+This phase follows on from Phase 3. Once we were satisfied with the basic functionality in the second phase, we worked on developing more complex features that were required for the delivery of the prototype. The features that were added were: the money system, the event system, increasing complexity of tiles, implementing simple events, and making the UI elements interactable. 
+
+Although many of these features were implemented concurrently, we used different branches for each feature so as not to create merge conflicts. Learning from the issues we had with merging in Phase 3, in Phase 4 we tested the functionality to ensure that it did not break the existing build before merging into the master branch. The development team would also pull from master regularly to ensure their working branch was up to date, which also allowed them to test the features they were working on with any additional features. Working in this way made it easy to identify any issues early on so that they could be fixed as they were encountered. 
+
+The end of the phase required us to deliver a working prototype, so more emphasis was placed on playtesting the game and identifying errors, and fixing them if they were critical. However, due to the time pressure, we could not fix all issues, and instead noted down any non-critical problems and modifications as issues to complete in the following phases. 
+
 
 ## Phase 5: Construction #3.
 
