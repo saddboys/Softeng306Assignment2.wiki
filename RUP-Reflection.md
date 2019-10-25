@@ -22,6 +22,14 @@ Due to this, the first phase went smoothly for our project: we had followed the 
 
 ## Phase 2: Elaboration. 
 
+During phase two, we planned the structure of the game; what classes we needed and how they would interact. This was done by considering, in more detail, what features the game would have. Since we have already decided the scope of the project, phase two was all about which classes were responsible for which feature (building, stat calculation, event handling etc.). 
+
+As we were developing the architecture, we kept in mind different possibilities' viability in terms of code flexibility. This was part of our architectural stability evaluation and risk minimisation; a risk we account for was that code would be difficult to adjust due to inconsistent handling of related features (for example, the build function could be split between the map and the toolbar, and this may cause confusion). Therefore, the architecture planning was to minimise this.
+
+The requirements were mostly considered in the previous phase, but the details of our implementation of these requirements were considered in more detail while we planned the architecture. For example, we considered how we would structure the scoring, and we discussed how to implement a story that would satisfy the climate change mapping required.
+
+Once we were satisfied with the architecture, we have agreed that the game's vision was achievable. We could then move on to the next phase, where we began implementation.
+
 ## Phase 3: Construction #1.
 
 ## Phase 4: Construction #2.
