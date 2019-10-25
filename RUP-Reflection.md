@@ -32,6 +32,17 @@ Once we were satisfied with the architecture, we have agreed that the game's vis
 
 ## Phase 3: Construction #1.
 
+Moving on to the first iteration of this project implementation, following the software architecture set up, we decided to divide the team into three pairs: primarily, the work allocation for the basic prototype is structure, stats, and toolbar. One person handles the start and end scenes. Because we were going to have a relatively short period of the construction phase, the final project will be built onto the prototype. Therefore it is essential to manage the team well and perform at a high standard individually.  The development team was implementing the code as getting familiar with development tools. The first phase primarily aimed to get basic features to work independently and test separately on each functionality. However, as some of the features are interrelated, it took some effort to refine the software architecture.
+
+For context: we were thinking about changing the interface a little bit. This is regarding which class is responsible for checking whether a structure can be built.
+Before: The tile has a StructureBuildRequest event, which notifies all other classes to check whether a given structure can be built on a given tile. I.e., the logic for the structure's requirements is spread across everything but the structure class or the structureFactory class - which is weird sounds hard to maintain. 
+
+After: The toolbar calls a StructureFactory's CanBuild method to see if the toolbar button should be greyed out or not. When a tile is clicked, the toolbar calls the StructureFactory's CanBuildOn(tile) method to see if it should allow the structure to be built. I.e., the logic for the structure's requirements is now all in the structure type's concrete StructureFactory implementation. For the StructureFactory implementation to get the needed data to check the requirements, it could, for example, have a City argument in its constructor and keep a reference to City.Stats. For the CityMap class, which does not have a reference to City, nor does it need to check requirements, it could call the concrete StructureFactory default constructor.  
+
+This is very well done and sets the fundamentals of the backend structure logic. The toolbar that uses the structure also can be tested at this stage because of the stable structure logic. 
+
+However, there was something that we could have done better. We were focusing on implementing codes on different branches, but we overlooked merge conflicts on Github and had no experience in merging game scenes. Therefore it took over half-day to combine work to one branch.    
+
 ## Phase 4: Construction #2.
 
 ## Phase 5: Construction #3.
