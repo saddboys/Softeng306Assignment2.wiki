@@ -48,7 +48,9 @@ This phase follows on from Phase 3. Once we were satisfied with the basic functi
 
 Although many of these features were implemented concurrently, we used different branches for each feature so as not to create merge conflicts. Learning from the issues we had with merging in Phase 3, in Phase 4 we tested the functionality to ensure that it did not break the existing build before merging into the master branch. The development team would also pull from master regularly to ensure their working branch was up to date, which also allowed them to test the features they were working on with any additional features. Working in this way made it easy to identify any issues early on so that they could be fixed as they were encountered. 
 
-The end of the phase required us to deliver a working prototype, so more emphasis was placed on playtesting the game and identifying errors, and fixing them if they were critical. However, due to the time pressure, we could not fix all issues, and instead noted down any non-critical problems and modifications as issues to complete in the following phases. 
+The end of the phase required us to deliver a working prototype, so more emphasis was placed on playtesting the game and identifying errors, and fixing them if they were critical. However, due to the time pressure, we could not fix all issues, and instead noted down any non-critical problems and modifications as issues to complete in the following phases.
+
+The iterative nature of RUP worked well for us in this phase, because it made sure that we were focused on the core functionality since we needed to create a working prototype. The testing we did to ensure that our prototype was functional also helped us discover improvements and minor fixes that needed to be made, so provided direction for the following phase. 
 
 
 ## Phase 5: Construction #3.
