@@ -1,5 +1,3 @@
-# PROTOTYPE
-
 ### Angela
 * Storyline & Endings
 * Story events
