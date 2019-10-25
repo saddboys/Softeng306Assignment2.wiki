@@ -52,4 +52,4 @@ All of the three construction phases show the software will iteratively progress
 
 And, finally, the game is set up on the web.
 
-Overall, being able to see everything fit together has been satisfying, and the incremental and iterative nature of RUP allowed us to build such a complex system with the confidence. There is no doubt that this project has been a rewarding experience for all of us.
+Overall, being able to see everything fit together has been satisfying, and the incremental and iterative nature of RUP allowed us to build such a complex system with confidence. There is no doubt that this project has been a rewarding experience for all of us.
