@@ -28,7 +28,7 @@ As we were developing the architecture, we kept in mind different possibilities'
 
 The requirements were mostly considered in the previous phase, but the details of our implementation of these requirements were considered in more detail while we planned the architecture. For example, we considered how we would structure the scoring, and we discussed how to implement a story that would satisfy the climate change mapping required.
 
-Once we were satisfied with the architecture, we have agreed that the game's vision was achievable. We could then move on to the next phase, where we began implementation.
+Once we were satisfied with the architecture, we have agreed that the game's vision was achievable. We could then move on to the next phase, where we began implementation. Phase 2, in general, worked well in creating a detailed implementation plan, which formed a good base for the rest of the project.
 
 ## Phase 3: Construction #1.
 
